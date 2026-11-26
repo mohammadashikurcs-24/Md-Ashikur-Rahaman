@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en" data-theme="sunset">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Homepage</title>
+    <!-- daisy ui cdn  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- themes -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+
+    <!-- font awesome cdn -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+
+
+
+
+     <!-- style tags -->
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      #profilePhoto {
+    transition: all 0.5s ease;
+}
+
+#profilePhoto:hover,
+#profilePhoto.photo-active {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+
+
+    </style>
+  </head>
+  <body style="font-family: monospace">
+    <header
+      style="scroll-margin-top: 100px; margin-bottom: 20px"
+      class="bg-{aqua}"
+    >
+      <div
+        style="
+          display: flex;
+          justify-content: space-between;
+          max-width: 90%;
+          margin: auto;
+          margin-top: 20px;
+        "
+      >
+        <h1 id="logo" style="font-size: 2rem; font-weight: bold; letter-spacing: 0.1cm">
+          <a href="#main-body"><span style="color: tomato">ASH</span>IK</a>
+        </h1>
+
+        <div
+          style="font-size: 1.2rem; align-items: center"
+          class="flex gap-[20px] lg:flex-row"
+        >
+          <a href="#About">About</a>
+          <a href="#Skills">Skills</a>
+          <a href="#Projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+    <main id="main-body">
+      <div id="About" class="hero bg-base-200">
+        <div class="hero-content flex-col lg:flex-row gap-[50px] p-[50px]">
+          <img
+            alt="Tailwind CSS hero component"
+            src="./photos/ashik.jpg"
+            class="max-w-sm rounded-lg shadow-2xl card transition duration-300 hover:shadow-xl hover:-translate-y-2"
+            id="profilePhoto"
+          />
+          <div>
+            <h1
+              class="text-5xl font-bold"
+              style="margin-bottom: 10px; color: mintcream"
+            >
+              ASHIKUR RAHAMAN
+            </h1>
+            <h2
+              class="text-3xl font-bold text-success"
+              style="color: yellowgreen"
+            >
+              Aspiring Software Engineer.
+            </h2>
+            <p
+              class="py-6 text-[16px]"
+              style="color: mintcream; font-weight: 400"
+            >
+              Aspiring Software Engineer passionate about web development,
+              problem-solving <br />
+              and building digital experiences that are both functional and
+              meaningful.
+            </p>
+
+            <div class="flex flex-wrap gap-5">
+              <div class="text-[17px] badge badge-primary">html</div>
+              <div class="text-[17px] badge badge-secondary">css</div>
+              <div class="text-[17px] badge badge-accent">react.js</div>
+              <div class="text-[17px] badge badge-success">node.js</div>
+              <div class="text-[17px] badge badge-info">javascript</div>
+              <div class="text-[17px] badge badge-primary">mongodb</div>
+              <div class="text-[17px] badge badge-success">github</div>
+              <div class="text-[17px] badge badge-warning">c++</div>
+              <div class="text-[17px] badge badge-error">web development</div>
+            </div>
+            <br /><br />
+
+            <button class="btn btn-info"> <a href="#Skills">Get Started</a></button>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- skills section -->
+      <section id="Skills" class="max-w-[90%] mx-auto mt-[100px]">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center"
+        >
+          <div
+            class="card w-96 bg-base-100 card-xl shadow-sm card transition duration-300 hover:shadow-xl hover:bg-slate-800 hover:-translate-y-2"
+          >
+            <div class="card-body">
+              <img src="./photos/html5-seeklogo.png" alt="" class="w-[50px]" />
+              <h2 class="card-title">HTML</h2>
+              <p class="mb-5">
+               Comfortable with writing structured, semantic HTML and building well-organized web page layouts.
+              </p>
+              <div class="card-actions">
+                <button class="btn btn-accent">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="card w-96 bg-base-100 card-xl shadow-sm card transition duration-300 hover:shadow-xl hover:bg-slate-800 hover:-translate-y-2"
+          >
+            <div class="card-body">
+              <img
+                src="./photos/c-plus-plus-logo.jpg"
+                alt=""
+                class="w-[50px]"
+              />
+              <h2 class="card-title">C++</h2>
+              <p class="mb-5">
+               Developing problem-solving skills through C++ with a focus on programming fundamentals, data structures, and algorithms.
+              </p>
+              <div class="card-actions">
+                <button class="btn btn-accent">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="card w-96 bg-base-100 card-xl shadow-sm card transition duration-300 hover:shadow-xl hover:bg-slate-800 hover:-translate-y-2"
+          >
+            <div class="card-body">
+              <img src="./photos/javascript--v1.jpg" alt="" class="w-[50px]" />
+              <h2 class="card-title">JavaScript</h2>
+              <p class="mb-5">
+                Working knowledge of JavaScript, including DOM manipulation, event handling, functions, arrays, and modern ES6+ features.
+              </p>
+              <div class="card-actions">
+                <button class="btn btn-accent">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="card w-96 bg-base-100 card-xl shadow-sm card transition duration-300 hover:shadow-xl hover:bg-slate-800 hover:-translate-y-2"
+          >
+            <div class="card-body">
+              <img src="./photos/nodejs.jpg" alt="" class="w-[50px]" />
+              <h2 class="card-title">Node JS</h2>
+              <p class="mb-5">
+                Exploring server-side JavaScript development, backend fundamentals, API development, and server-side application logic.
+              </p>
+              <div class="card-actions">
+                <button class="btn btn-accent">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="card w-96 bg-base-100 card-xl shadow-sm card transition duration-300 hover:shadow-xl hover:bg-slate-800 hover:-translate-y-2"
+          >
+            <div class="card-body">
+              <img src="./photos/github.png" alt="" class="w-[50px]" />
+              <h2 class="card-title">Github</h2>
+              <p class="mb-5">
+                Familiar with Git and GitHub for version control, repository management, code tracking, and project collaboration.
+              </p>
+              <div class="card-actions">
+                <button class="btn btn-accent">See Details</button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="card w-96 bg-base-100 card-xl shadow-sm card transition duration-300 hover:shadow-xl hover:bg-slate-800 hover:-translate-y-2"
+          >
+            <div class="card-body">
+              <img src="./photos/reactjs.png" alt="" class="w-[50px]" />
+              <h2 class="card-title">React JS</h2>
+              <p class="mb-5">
+                Building knowledge of component-based development, reusable UI components, props, state, and interactive interfaces.
+              </p> 
+              <div class="card-actions">
+                <button class="btn btn-accent">See Details</button>
+              </div>
+            </div>
+          </div>
+
+
+            <div
+            class="card w-96 bg-base-100 card-xl shadow-sm card transition duration-300 hover:shadow-xl hover:bg-slate-800 hover:-translate-y-2 extra-card hidden"
+          >
+            <div class="card-body">
+              <img src="./photos/mongo.png" alt="" class="w-[50px]" />
+              <h2 class="card-title">MongoDB</h2>
+              <p class="mb-5">
+                Building knowledge of component-based development, reusable UI components, props, state, and interactive interfaces.
+              </p> 
+              <div class="card-actions">
+                <button class="btn btn-accent">See Details</button>
+              </div>
+            </div>
+          </div>
+
+            <div
+            class="card w-96 bg-base-100 card-xl shadow-sm card transition duration-300 hover:shadow-xl hover:bg-slate-800 hover:-translate-y-2 extra-card hidden"
+          >
+            <div class="card-body">
+              <img src="./photos/next.jpg" alt="" class="w-[50px]" />
+              <h2 class="card-title">Next.JS</h2>
+              <p class="mb-5">
+                Building knowledge of component-based development, reusable UI components, props, state, and interactive interfaces.
+              </p> 
+              <div class="card-actions">
+                <button class="btn btn-accent">See Details</button>
+              </div>
+            </div>
+          </div>
+
+            <div
+            class="card w-96 bg-base-100 card-xl shadow-sm card transition duration-300 hover:shadow-xl hover:bg-slate-800 hover:-translate-y-2 extra-card hidden"
+          >
+            <div class="card-body">
+              <img src="./photos/sql.png" alt="" class="w-[50px]" />
+              <h2 class="card-title">SQL</h2>
+              <p class="mb-5">
+                Building knowledge of component-based development, reusable UI components, props, state, and interactive interfaces.
+              </p> 
+              <div class="card-actions">
+                <button class="btn btn-accent">See Details</button>
+              </div>
+            </div>
+          </div>
+
+
+
+
+        </div>
+
+
+        <div class="flex justify-center mt-10">
+    <button id="showMoreBtn" class="btn btn-primary">
+        Show More
+    </button>
+</div>
+      </section>
+
+
+      <!-- projects section -->
+
+     <section id="Projects" class=" mx-auto mt-[100px] p-5">
+  <div class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-10 justify-items-center">
+
+    <!-- Spendly -->
+    <div class="card w-full shadow-sm group overflow-hidden relative">
+      <figure>
+        <img src="./photos/spendly.jpg" alt="Spendly Expense Tracker" 
+             class="transition-transform duration-500 group-hover:scale-105" />
+      </figure>
+
+      <div class="card-body opacity-0 transition-all duration-300 group-hover:opacity-100">
+        <h1 class="card-title text-3xl text-white">
+          1. Spendly — Expense Tracker
+        </h1>
+        <p>
+          A personal finance tracker to manage daily expenses, monitor income, and analyze spending habits through an interactive dashboard.
+        </p>
+
+        <div class="card-actions justify-end">
+          <button class="btn btn-primary">Live Demo</button>
+          <button class="btn btn-primary">GitHub</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- JobTrack -->
+    <div class="card w-full shadow-sm group overflow-hidden relative">
+      <figure>
+        <img src="./photos/jobforge.jpg" alt="JobTrack Job Application Manager"
+             class="transition-transform duration-500 group-hover:scale-105" />
+      </figure>
+
+      <div class="card-body opacity-0 transition-all duration-300 group-hover:opacity-100">
+        <h1 class="card-title  text-3xl text-white">
+          2. JobTrack — Job Application Manager
+        </h1>
+        <p>
+          A job application management tool to organize applications, track interview progress, and manage your job search in one place.
+        </p>
+
+        <div class="card-actions justify-end">
+          <button class="btn btn-primary">Live Demo</button>
+          <button class="btn btn-primary">GitHub</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SkillForge -->
+    <div class="card w-full shadow-sm group overflow-hidden relative">
+      <figure>
+        <img src="./photos/skillforge.jpg" alt="SkillForge Learning Platform"
+             class="transition-transform duration-500 group-hover:scale-105" />
+      </figure>
+
+      <div class="card-body opacity-0 transition-all duration-300 group-hover:opacity-100">
+        <h1 class="card-title  text-3xl text-white">
+          3. SkillForge — Learning Platform
+        </h1>
+        <p>
+          A learning platform designed to help users explore courses, track learning progress, and develop new skills through structured learning paths.
+        </p>
+
+        <div class="card-actions justify-end">
+          <button class="btn btn-primary">Live Demo</button>
+          <button class="btn btn-primary">GitHub</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- InnGo -->
+    <div class="card w-full shadow-sm group overflow-hidden relative">
+      <figure>
+        <img src="./photos/inngo2.jpg" alt="InnGo Hotel Booking Platform"
+             class="transition-transform duration-500 group-hover:scale-105" />
+      </figure>
+
+      <div class="card-body opacity-0 transition-all duration-300 group-hover:opacity-100">
+        <h1 class="card-title  text-3xl text-white">
+          4. InnGo — Hotel Booking Platform
+        </h1>
+        <p>
+          A hotel booking platform that simplifies discovering hotels, comparing accommodations, and managing reservations.
+        </p>
+
+        <div class="card-actions justify-end">
+          <button class="btn btn-primary">Live Demo</button>
+          <button class="btn btn-primary">GitHub</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- footer section -->
+<footer id="contact" class="footer sm:footer-horizontal bg-neutral text-neutral-content items-center p-10 mt-[80px]">
+  <aside class="grid-flow-col items-center">
+    <h1 style="font-size: 2rem; font-weight: bold; margin-right: 20px; letter-spacing: 0.1cm">
+          <a href="#main-body"><span style="color: tomato">ASH</span>IK</a>
+        </h1>
+    
+    <p>Copyright © 2026 - All right reserved</p>
+  </aside>
+  <nav class="grid-flow-col gap-4 md:place-self-center md:justify-self-end">
+   <a href="https://www.facebook.com/ashikur.rahman.821836/" target="_blank"><i class="fa-brands fa-facebook text-2xl" ></i></a>
+   <a href="https://www.linkedin.com/in/md-ashikur-rahaman-27794032b/" target="_blank"><i class="fa-brands fa-linkedin text-2xl" ></i></a>
+   <a href="mohamamdashikurcs@gmail.com" target="_blank"><i class="fa-solid fa-envelope text-2xl"></i></a>
+   <a href=""><i class="fa-brands fa-github text-2xl" ></i></a>
+    
+    
+  </nav>
+</footer>
+
+
+    </main>
+
+    <script>
+        const logo = document.getElementById("logo");
+const photo = document.getElementById("profilePhoto");
+
+logo.addEventListener("click", () => {
+    photo.classList.toggle("photo-active");
+});
+
+
+
+const showMoreBtn = document.getElementById("showMoreBtn");
+const extraSkills = document.querySelectorAll(".extra-card");
+
+showMoreBtn.addEventListener("click", () => {
+
+    extraSkills.forEach((card) => {
+        card.classList.toggle("hidden");
+    });
+
+    if (showMoreBtn.innerText === "Show More") {
+        showMoreBtn.innerText = "Show Less";
+    } else {
+        showMoreBtn.innerText = "Show More";
+    }
+
+});
+    </script>
+  </body>
+</html>
